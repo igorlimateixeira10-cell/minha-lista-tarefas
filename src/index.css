@@ -1,0 +1,303 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: #0b1f18;
+  background-image: 
+    radial-gradient(circle at 15% 20%, rgba(16, 185, 129, 0.18) 0%, transparent 45%),
+    radial-gradient(circle at 85% 80%, rgba(5, 150, 105, 0.15) 0%, transparent 45%),
+    linear-gradient(135deg, #064e3b 0%, #021a14 100%);
+  color: #f0fdf4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Elementos gráficos 3D tecnológicos no fundo */
+body::before,
+body::after {
+  content: '';
+  position: absolute;
+  border-radius: 28px;
+  z-index: 0;
+  pointer-events: none;
+}
+
+body::before {
+  top: 15%;
+  left: 12%;
+  width: 130px;
+  height: 130px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.07) 0%, rgba(52, 211, 153, 0.02) 100%);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+  transform: rotate(-12deg);
+}
+
+body::after {
+  bottom: 18%;
+  right: 14%;
+  width: 160px;
+  height: 100px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(16, 185, 129, 0.03) 100%);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
+  transform: rotate(8deg);
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 480px;
+  padding: 24px;
+  z-index: 1;
+}
+
+/* CARD CENTRAL TECNOLÓGICO */
+.card {
+  background: rgba(13, 27, 22, 0.82);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  padding: 40px;
+  border-radius: 24px;
+  border: 1px solid rgba(52, 211, 153, 0.25);
+  box-shadow: 
+    0 30px 60px -15px rgba(0, 0, 0, 0.6),
+    0 0 25px rgba(16, 185, 129, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.15);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.app-subtitle {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #34d399;
+  font-weight: 700;
+}
+
+.app-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-top: 4px;
+  margin-bottom: 0;
+  letter-spacing: -0.5px;
+}
+
+h2 {
+  color: #a7f3d0;
+  margin-top: 0;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 13px 16px;
+  background-color: rgba(5, 46, 34, 0.6);
+  border: 1px solid rgba(52, 211, 153, 0.25);
+  border-radius: 12px;
+  color: #ffffff;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+input[type="text"]::placeholder {
+  color: #6ee7b7;
+  opacity: 0.5;
+}
+
+input[type="text"]:focus {
+  border-color: #34d399;
+  background-color: rgba(5, 46, 34, 0.9);
+  box-shadow: 0 0 0 4px rgba(52, 211, 153, 0.2);
+}
+
+button {
+  background: linear-gradient(135deg, #10b981 0%, #047857 100%);
+  color: white;
+  border: none;
+  padding: 13px 20px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  box-shadow: 0 4px 15px rgba(16, 185, 129, 0.35);
+  transition: all 0.25s ease;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #059669 0%, #065f46 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(16, 185, 129, 0.5);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+.header-tarefas {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* BOTÃO SAIR (Com o mesmo estilo verde e tecnológico do botão Adicionar) */
+.btn-sair {
+  background: linear-gradient(135deg, #10b981 0%, #047857 100%);
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  box-shadow: 0 4px 15px rgba(16, 185, 129, 0.35);
+  transition: all 0.25s ease;
+}
+
+.btn-sair:hover {
+  background: linear-gradient(135deg, #059669 0%, #065f46 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(16, 185, 129, 0.5);
+}
+
+.btn-sair:active {
+  transform: translateY(0);
+}
+
+.form-grupo {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+/* FILTROS / ABAS */
+.filtros-container {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+  background: rgba(3, 28, 20, 0.5);
+  padding: 4px;
+  border-radius: 12px;
+  border: 1px solid rgba(52, 211, 153, 0.15);
+}
+
+.btn-filtro {
+  flex: 1;
+  background: transparent;
+  color: #94a3b8;
+  border: none;
+  padding: 8px 10px;
+  font-size: 12px;
+  font-weight: 500;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: none;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.btn-filtro:hover {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.04);
+  transform: none;
+  box-shadow: none;
+}
+
+.btn-filtro.ativo {
+  background: rgba(52, 211, 153, 0.15);
+  color: #34d399;
+  font-weight: 600;
+  border: 1px solid rgba(52, 211, 153, 0.3);
+}
+
+.badge {
+  background: rgba(52, 211, 153, 0.2);
+  color: #34d399;
+  padding: 1px 6px;
+  border-radius: 6px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(5, 46, 34, 0.4);
+  padding: 13px 16px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  border: 1px solid rgba(52, 211, 153, 0.15);
+  transition: all 0.2s ease;
+}
+
+li:hover {
+  border-color: rgba(52, 211, 153, 0.4);
+  background: rgba(5, 46, 34, 0.7);
+  transform: translateY(-1px);
+}
+
+li span {
+  cursor: pointer;
+  word-break: break-all;
+  font-size: 14px;
+  color: #f0fdf4 !important;
+  font-weight: 500;
+  flex: 1;
+}
+
+/* Tarefa Concluída */
+.concluida-item span {
+  text-decoration: line-through;
+  color: #64748b !important;
+  opacity: 0.6;
+}
+
+li button {
+  background: rgba(239, 68, 68, 0.12);
+  color: #fca5a5;
+  padding: 6px 12px;
+  font-size: 12px;
+  border: 1px solid rgba(239, 68, 68, 0.25);
+  box-shadow: none;
+}
+
+li button:hover {
+  background: #dc2626;
+  color: white;
+  transform: translateY(0);
+  box-shadow: 0 2px 8px rgba(220, 38, 38, 0.4);
+}
+
+.empty-state {
+  text-align: center;
+  color: #64748b;
+  font-size: 13px;
+  padding: 20px 0;
+}
